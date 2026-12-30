@@ -7,7 +7,7 @@
 ## 여는 방법
 
 - **내려받아서 열기:** 이 페이지 위쪽의 초록색 **Code** 버튼 → **Download ZIP** → 압축을 풀고 `index.html`을 두 번 누릅니다. 설치할 것은 없습니다.
-- **웹에서 바로 열기:** https://redpiggykim.github.io/3d-ai-prompt-book/
+- **웹에서 바로 열기:** https://redpiggykim.github.io/3d-ai-prompt-book/ (준비 중이라 아직 열리지 않을 수 있습니다. 그동안은 위 방법으로 열어 주세요)
 
 ## 쓰는 방법
 
